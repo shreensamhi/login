@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playwrite+PE:wght@100..400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/all.min.css">
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <main>
+    <section id="login" class="">
+      <div class="container d-flex justify-content-center pt-5">
+        <div class="card w-50">
+          <div class="card-body text-center p-5">
+            <h1>Smart Login System</h1>
+            <input type="text" name="" oninput="validateForm(this)" id="nameUser" class="form-control my-3 d-none" placeholder="Enter Your Name">
+            <div class="alert alert-danger d-none p-2">Name must start with a capital letter, contain 4–10 characters, and can include an optional last name.</div>
+            <input type="email" name="" oninput="validateForm(this)" id="emailUser" class="form-control my-3" placeholder="Enter Your Email">
+            <div class="alert alert-danger d-none p-2">Email must be a valid Gmail or Yahoo address (e.g., example@gmail.com).</div>
+            <input type="password" name="" oninput="validateForm(this)" id="passwordUser" class="form-control my-3" placeholder="Enter Your Password">
+            <div class="alert alert-danger d-none p-2">Password must be at least 6 characters and include both letters and numbers.</div>
+            <div id="error" class="d-none"></div>
+            <button class="btn w-100 my-3" id="btn"></button>
+            <p class="mt-4 text-white" id="sign"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="d-none" id="pageLogin">
+      <nav class="fixed-top py-2">
+        <div class="container d-flex justify-content-between">
+          <h2 id="logo" class="text-decoration-none">SMART LOGIN</h2>
+          <button class="btn" onclick="logInPage()">Logout</button>
+        </div>
+      </nav>
+      <div class="container d-flex justify-content-center pt-5 mt-5">
+        <div class="card w-50 mt-5">
+          <div class="card-body text-center p-5">
+            <h1 id="welcome"></h1>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <script src="js/java.js"></script>
+</body>
+
+</html>

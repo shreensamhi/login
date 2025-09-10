@@ -1,0 +1,32 @@
+body ,.card{
+  background-color: #24353f;
+}
+.card,nav{
+    box-shadow: -5px 2px 54px -9px rgba(0, 0, 0, 1);
+}
+h1{
+  color: #17a2b8;
+  font-size: 2.5rem;
+}
+h2{
+  color: #17a2b8;
+}
+input ,input::placeholder{
+  background-color: transparent !important;
+  color: white !important;
+}
+input:focus{
+  border-color: #17a2b8;
+  box-shadow: none !important;
+}
+.btn{
+  border-color: #17a2b8;
+  color: #17a2b8;
+}
+.btn:hover{
+  background-color: #17a2b8;
+  color: white;
+}
+nav{
+  margin-bottom: 4rem;
+}
